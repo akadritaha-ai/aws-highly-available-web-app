@@ -6,7 +6,7 @@ A fault-tolerant, auto-scaling web application infrastructure deployed on Amazon
 
 ## Reference Architecture Overview
 
-![End-to-End AWS High Availability Architecture](./images/architecture_diagram.png)
+![End-to-End AWS High Availability Architecture](./images/architecture_diagram.jpg)
 
 ### Architectural Tiers & Traffic Flow
 1. **Edge & DNS Layer:** Users resolve the domain via **Amazon Route 53** and connect through **Amazon CloudFront** (which caches static assets stored in **Amazon S3**) before forwarding dynamic HTTP requests to the load balancer.
